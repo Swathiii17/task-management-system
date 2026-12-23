@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/api/tasks/not-a-valid-id"
+method: GET
+order: 13000

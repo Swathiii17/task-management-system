@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/api/tasks?search=assignment"
+method: GET
+queryParams:
+  search: assignment
+order: 8000

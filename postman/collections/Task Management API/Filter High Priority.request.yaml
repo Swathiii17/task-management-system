@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/api/tasks?priority=High"
+method: GET
+queryParams:
+  priority: High
+order: 7000

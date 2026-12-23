@@ -1,0 +1,23 @@
+$kind: http-request
+url: "{{baseUrl}}/api/tasks"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Complete Node.js Assignment",
+      "description": "Build a REST API using Express",
+      "priority": "High",
+      "status": "Pending",
+      "dueDate": "2026-12-30"
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      if (pm.response.code === 201) {
+        pm.collectionVariables.set('taskId', pm.response.json().data._id);
+      }
+    language: text/javascript
+order: 2000

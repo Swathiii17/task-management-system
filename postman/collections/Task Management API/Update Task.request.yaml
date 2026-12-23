@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/api/tasks/{{taskId}}"
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "status": "In Progress",
+      "priority": "Medium"
+    }
+order: 5000

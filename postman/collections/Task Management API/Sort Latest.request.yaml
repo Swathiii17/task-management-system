@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/api/tasks?sort=latest"
+method: GET
+queryParams:
+  sort: latest
+order: 9000
